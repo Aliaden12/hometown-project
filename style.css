@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  max-width: 100%;
+  font-family: 'Jost', sans-serif;
+  background-color: #f1faee;
+}
+
+/* Hero Section  */
+
+#hero {
+  background-image: url('Elite.JPG');
+  background-repeat: no-repeat;
+  background-position: center center;
+  text-align: center;
+  height: 400px;
+  padding: 20;
+  margin: 10px auto;
+  border: none;
+  overflow: hidden;
+  color: white;
+  border-radius: 10px;
+}
+
+.header1 {
+  background: #005f73;
+  margin: 120px auto 20px auto;
+  width: 300px;
+  padding: 10px;
+  border-radius: 10px;
+}
+.header2 {
+  background: #1b263b;
+  border-radius: 10px;
+  margin: 20px auto 5px auto;
+  width: 400px;
+  padding: 10px;
+}
+
+/* ActivitiesSection  */
+
+#Activities {
+  text-align: center;
+  margin: 20px auto;
+}
+#content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#education {
+  margin: 10px 50px auto 50px;
+  width: 200px;
+}
+#beach {
+  margin: 10px 50px auto 50px;
+  width: 200px;
+}
+#play {
+  margin: 10px 50px auto 50px;
+  width: 200px;
+}
+.photo {
+  width: 100px;
+  border-radius: 50%;
+}
+
+/* Guide Section  */
+
+#guide {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  width: 500px;
+  margin: 10px auto;
+  background-color: #8aa2cf;
+  border-bottom: 10px solid #005f73;
+}
+.aden {
+  width: 170px;
+  border-radius: 10px;
+}
+.sub-guide {
+  margin: 0 40px;
+}
+.description {
+  font-style: italic;
+}
